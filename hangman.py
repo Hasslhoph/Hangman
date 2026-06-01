@@ -46,6 +46,7 @@ def main():
 
         if "_" not in my_str:
             print("Поздравляю! Вы выиграли!")
+            print(f"Ваше слово: {my_str.replace(" ", "")}")
             break
         else:
             print(" ")
